@@ -1,0 +1,40 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/titulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mis Pedidos Locales"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="10dp"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvPedidos"
+        android:layout_width="376dp"
+        android:layout_height="559dp"
+        android:layout_above="@id/btnSincronizar"
+        android:layout_below="@id/titulo"
+        android:layout_marginBottom="55dp" />
+
+    <Button
+        android:id="@+id/btnSincronizar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/btnExportarCSV"
+        android:layout_marginBottom="21dp"
+        android:backgroundTint="#FF9800"
+        android:text="Sincronizar con Servidor" />
+
+    <Button
+        android:id="@+id/btnExportarCSV"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="22dp"
+        android:backgroundTint="#4CAF50"
+        android:text="Exportar Pedidos a CSV" />
+</RelativeLayout>

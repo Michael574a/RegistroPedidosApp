@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tvDetalleTitulo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Detalle del Pedido"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Fotografía Local -->
+        <ImageView
+            android:id="@+id/ivDetalleFoto"
+            android:layout_width="352dp"
+            android:layout_height="205dp"
+            android:layout_marginBottom="15dp"
+            android:background="#EEEEEE"
+            android:scaleType="centerCrop"
+            android:src="@android:drawable/ic_menu_camera" />
+
+        <TextView android:id="@+id/detFecha" android:layout_width="match_parent" android:layout_height="wrap_content" android:textStyle="italic" android:layout_marginBottom="10dp" android:textColor="#666666"/>
+        <TextView android:id="@+id/detCliente" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="18sp" android:textStyle="bold" android:layout_marginBottom="5dp"/>
+        <TextView android:id="@+id/detTelefono" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="5dp"/>
+        <TextView android:id="@+id/detDireccion" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="5dp"/>
+        <TextView android:id="@+id/detDetalle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="5dp"/>
+        <TextView android:id="@+id/detPago" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="5dp" android:textColor="#2E7D32" android:textStyle="bold"/>
+        <TextView android:id="@+id/detGps" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="15dp" android:textSize="12sp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Punto de entrega en Mapa:"
+            android:textStyle="bold"/>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="10dp">
+
+            <Button
+                android:id="@+id/btnIniciarRuta"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Iniciar Ruta"
+                android:backgroundTint="#4CAF50"
+                android:layout_marginEnd="8dp"/>
+
+            <Button
+                android:id="@+id/btnDetenerRuta"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Detener"
+                android:backgroundTint="#F44336"
+                android:visibility="gone"/>
+
+            <TextView
+                android:id="@+id/tvCronometro"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="00:00"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginStart="15dp"/>
+        </LinearLayout>
+        <org.osmdroid.views.MapView
+            android:id="@+id/mapaDetalle"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:layout_marginTop="10dp" />
+
+    </LinearLayout>
+</ScrollView>
